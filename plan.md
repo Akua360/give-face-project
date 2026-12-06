@@ -1,4 +1,5 @@
 PSEUDOCODE
+
 Ask for amount
 amount should not be less than or equal to 0 
 if amount imputed is less than or equal to show invalid amount and ask for amount to be imputed again
