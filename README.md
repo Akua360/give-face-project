@@ -1,1 +1,4 @@
-
+NAME- AKUA FRIMPOMAA
+COHORT- COHORT C
+BRIEF CHOSEN - MOBILE MONEY FEE CALCULATOR
+https://rate-guided-transfer.lovable.app
